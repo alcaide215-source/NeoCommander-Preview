@@ -4,20 +4,22 @@
 
 A portable, dual-pane file manager for Windows x64. Keep the source and destination side by side, protect originals by default and review interrupted copies before resuming.
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta2/NeoCommander-0.7-Beta2-dev136-Windows-x64.zip)
 
-[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
+[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta2) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta2/NeoCommander-0.7-Beta2-dev136-Windows-x64.zip)
 
-Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. Keep Windows protections enabled and test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
+Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (ZIP) · `42d1a36dc7a0ba3e778bfe2b5b3dec1f009bfb76843bb9f1f3ffab28385f183e`
+SHA-256 (ZIP) · `d52c0236ab66020d89a0ec2d34928a434aee69007f8a4afa6594d9036a568a0b`
 
 </details>
+
+**Current download: 0.7 Beta 2 (dev136).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta).
 
 ## Modern view: two panes to work with
 
@@ -45,13 +47,13 @@ Here, both destinations passed the check, but only one of two items had a record
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
-*The screenshots show the running app with temporary test files. The Transfers image is cropped to omit test paths.*
+*The screenshots are from earlier builds of the running app with temporary test files. The Transfers image is cropped to omit test paths.*
 
 ## Roadmap
 
-The dev132 Windows Server 2022 x64 test run passed 14 of 14 phases with 63 screenshots. This was an isolated test. Real hardware and interrupted transfers still need more coverage.
+The dev136 Windows Server 2022 x64 test run passed 14 of 14 phases, 11 WPF closures and 70 automatically verified screenshots. The published executable and extracted ZIP were checked. Real hardware, physical interruptions and visual review of new captures remain pending.
 
-- **Next** · Test conflicting filenames across batches and queues with several warnings.
+- **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
 - **Usability** · Review keyboard navigation, accessibility and remaining translations.
 - **Before stable release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide.
