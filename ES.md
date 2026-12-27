@@ -1,11 +1,20 @@
-# Dual Explorer
+# Neo Commander
 
 [English](README.md) · **Español**  |  [Hoja de ruta](#hoja-de-ruta) · [Participa](#participa)
 
 Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el origen y el destino a la vez, proteger los originales desde el primer momento y revisar una copia interrumpida antes de continuar.
 
-**Versión en desarrollo · 0.7.40-dev130**  
+**Versión en desarrollo · 0.7.40-dev131**
+
 Aquí puedes ver capturas, seguir los avances y proponer mejoras. El código sigue en privado. Aún no hay una descarga pública.
+
+## Dos paneles y diez teclas
+
+¿Usabas gestores de archivos en MS-DOS? Pulsa **F11** o **Clásico** para ver las columnas sobre fondo azul y la selección en cian. La fila inferior muestra las acciones de **F1 a F10**. Usa **Tab** para cambiar de lado. **F9** abre el menú y **F10** pregunta antes de salir.
+
+![Vista clásica en español con dos carpetas de prueba y la barra de teclas](classic-es.png)
+
+Pulsa **F11** otra vez para recuperar la vista moderna sin perder tu selección. La preferencia se guarda en tu perfil. Los nombres se ordenan por número, así que Track 2 aparece antes que Track 10.
 
 ## ¿Qué pasa si una copia se queda a medias?
 
@@ -13,7 +22,7 @@ Los lotes recuperados quedan en pausa. En **Transferencias**, pulsa **Verificar 
 
 ![Dos lotes en pausa. Un elemento carece de identidad guardada y el botón Continuar cola está desactivado.](transfers-es.png)
 
-En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de los dos elementos tenía una identidad guardada. Si alguien sustituyó el otro por un archivo del mismo tamaño y fecha, el cambio podría pasar inadvertido. Puedes aplazar el segundo lote o revisar sus originales y confirmar. Al continuar, Dual Explorer repite la comprobación.
+En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de los dos elementos tenía una identidad guardada. Si alguien sustituyó el otro por un archivo del mismo tamaño y fecha, el cambio podría pasar inadvertido. Puedes aplazar el segundo lote o revisar sus originales y confirmar. Al continuar, Neo Commander repite la comprobación.
 
 Esta revisión no compara el contenido de los archivos ni recorre las subcarpetas. Comprueba por separado los archivos ya copiados.
 
@@ -25,11 +34,11 @@ Esta revisión no compara el contenido de los archivos ni recorre las subcarpeta
 - Pulsa **F3** para ver, **F4** para editar o **F5** para copiar. Para mover dentro de la misma unidad con **F6** tienes que desactivar **Proteger originales**.
 - Cambia de español a inglés y viceversa sin reiniciar. El resumen de la última copia conserva las cifras en el idioma elegido. Algunos mensajes siguen en español.
 
-*Las dos capturas muestran la aplicación en ejecución con archivos temporales. La de Transferencias está recortada para ocultar las rutas de prueba.*
+*Las capturas muestran la aplicación en ejecución con archivos temporales. La de Transferencias está recortada para ocultar las rutas de prueba.*
 
 ## Hoja de ruta
 
-Dev130 superó las 14 fases de la prueba en Windows Server 2022 x64, con 80 comprobaciones. El ensayo se hizo en un entorno aislado. Aún quedan pruebas en equipos físicos y con interrupciones reales.
+Dev131 superó las 14 fases de la prueba en Windows Server 2022 x64, con 63 capturas. El ensayo se hizo en un entorno aislado. Aún quedan pruebas en equipos físicos y con interrupciones reales.
 
 - **Próximo paso** · Probar nombres repetidos entre lotes y colas con varios avisos.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.
@@ -40,6 +49,6 @@ Dev130 superó las 14 fases de la prueba en Windows Server 2022 x64, con 80 comp
 
 ¿Qué te gustaría comprobar antes de reanudar una copia? Puedes escribir en español o en inglés.
 
-[Sugerir una mejora](https://github.com/alcaide215-source/DualExplorer-Preview/issues/new?title=Mejora%20%C2%B7%20&body=%3C%21--%20Mensaje%20p%C3%BAblico.%20Omite%20datos%20privados%2C%20rutas%20y%20registros.%20--%3E%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20tarea%20quieres%20hacer%3F%0A%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20te%20cuesta%20ahora%3F%0A%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20cambio%20te%20ayudar%C3%ADa%3F%0A) · [Comunicar un problema](https://github.com/alcaide215-source/DualExplorer-Preview/issues/new?title=Problema%20%C2%B7%20&body=%3C%21--%20Mensaje%20p%C3%BAblico.%20Omite%20datos%20privados%2C%20rutas%20y%20registros.%20--%3E%0A%0A%23%23%23%20Versi%C3%B3n%20de%20Dual%20Explorer%20y%20Windows%2C%20si%20procede%0A%0A%0A%23%23%23%20Pasos%20para%20reproducirlo%20con%20archivos%20de%20prueba%0A%0A%0A%23%23%23%20Qu%C3%A9%20esperabas%0A%0A%0A%23%23%23%20Qu%C3%A9%20ocurri%C3%B3%0A) · [Ver las propuestas e incidencias](https://github.com/alcaide215-source/DualExplorer-Preview/issues)
+[Sugerir una mejora](https://github.com/alcaide215-source/NeoCommander-Preview/issues/new?title=Mejora%20%C2%B7%20&body=%3C%21--%20Mensaje%20p%C3%BAblico.%20Omite%20datos%20privados%2C%20rutas%20y%20registros.%20--%3E%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20tarea%20quieres%20hacer%3F%0A%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20te%20cuesta%20ahora%3F%0A%0A%0A%23%23%23%20%C2%BFQu%C3%A9%20cambio%20te%20ayudar%C3%ADa%3F%0A) · [Comunicar un problema](https://github.com/alcaide215-source/NeoCommander-Preview/issues/new?title=Problema%20%C2%B7%20&body=%3C%21--%20Mensaje%20p%C3%BAblico.%20Omite%20datos%20privados%2C%20rutas%20y%20registros.%20--%3E%0A%0A%23%23%23%20Versi%C3%B3n%20de%20Neo%20Commander%20y%20Windows%2C%20si%20procede%0A%0A%0A%23%23%23%20Pasos%20para%20reproducirlo%20con%20archivos%20de%20prueba%0A%0A%0A%23%23%23%20Qu%C3%A9%20esperabas%0A%0A%0A%23%23%23%20Qu%C3%A9%20ocurri%C3%B3%0A) · [Ver las propuestas e incidencias](https://github.com/alcaide215-source/NeoCommander-Preview/issues)
 
 **Los comentarios son públicos.** Usa nombres de archivo inventados. Evita datos personales, rutas reales, registros y capturas privadas.
