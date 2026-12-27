@@ -19,6 +19,14 @@ SHA-256 (ZIP) · `42d1a36dc7a0ba3e778bfe2b5b3dec1f009bfb76843bb9f1f3ffab28385f18
 
 </details>
 
+## Vista moderna: dos paneles para trabajar
+
+![Descargas a la izquierda y Documentos a la derecha, con Proteger originales activado.](panes-es.png)
+
+- Empieza en Descargas y Documentos. Usa las pestañas para mantener abiertas otras carpetas.
+- Pulsa **F3** para ver, **F4** para editar o **F5** para copiar. Para mover dentro de la misma unidad con **F6** tienes que desactivar **Proteger originales**.
+- Cambia de español a inglés y viceversa sin reiniciar. El resumen de la última copia conserva las cifras en el idioma elegido. Algunos mensajes siguen en español.
+
 ## Dos paneles y diez teclas
 
 ¿Usabas gestores de archivos en MS-DOS? Pulsa **F11** o **Clásico** para ver las columnas sobre fondo azul y la selección en cian. La fila inferior muestra las acciones de **F1 a F10**. Usa **Tab** para cambiar de lado. **F9** abre el menú y **F10** pregunta antes de salir.
@@ -36,14 +44,6 @@ Los lotes recuperados quedan en pausa. En **Transferencias**, pulsa **Verificar 
 En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de los dos elementos tenía una identidad guardada. Si alguien sustituyó el otro por un archivo del mismo tamaño y fecha, el cambio podría pasar inadvertido. Puedes aplazar el segundo lote o revisar sus originales y confirmar. Al continuar, Neo Commander repite la comprobación.
 
 Esta revisión no compara el contenido de los archivos ni recorre las subcarpetas. Comprueba por separado los archivos ya copiados.
-
-## Trabajar con dos paneles
-
-![Descargas a la izquierda y Documentos a la derecha, con Proteger originales activado.](panes-es.png)
-
-- Empieza en Descargas y Documentos. Usa las pestañas para mantener abiertas otras carpetas.
-- Pulsa **F3** para ver, **F4** para editar o **F5** para copiar. Para mover dentro de la misma unidad con **F6** tienes que desactivar **Proteger originales**.
-- Cambia de español a inglés y viceversa sin reiniciar. El resumen de la última copia conserva las cifras en el idioma elegido. Algunos mensajes siguen en español.
 
 *Las capturas muestran la aplicación en ejecución con archivos temporales. La de Transferencias está recortada para ocultar las rutas de prueba.*
 

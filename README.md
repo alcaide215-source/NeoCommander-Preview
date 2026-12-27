@@ -19,6 +19,14 @@ SHA-256 (ZIP) · `42d1a36dc7a0ba3e778bfe2b5b3dec1f009bfb76843bb9f1f3ffab28385f18
 
 </details>
 
+## Modern view: two panes to work with
+
+![Downloads on the left and Documents on the right, with Protect originals enabled.](panes-en.png)
+
+- Start in Downloads and Documents. Use tabs to keep other folders open.
+- Press **F3** to view, **F4** to edit or **F5** to copy. Same-drive moves with **F6** require turning off **Protect originals**.
+- Switch between English and Spanish without restarting. The last copy counts stay visible in the selected language. Some messages still appear in Spanish.
+
 ## Two panes and ten keys
 
 Remember managing files in DOS? Press **F11** or choose **Classic** for a blue background, cyan selection and a clickable **F1 to F10** bar. Press **Tab** to switch panes. **F9** opens the menu and **F10** asks before closing.
@@ -36,14 +44,6 @@ Recovered batches stay paused. In **Transfers**, choose **Verify queue without c
 Here, both destinations passed the check, but only one of two items had a recorded identity. A replacement with the same size and timestamp could go unnoticed. You can defer the second batch or review its originals and confirm. Resuming runs the check again.
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
-
-## Working in two panes
-
-![Downloads on the left and Documents on the right, with Protect originals enabled.](panes-en.png)
-
-- Start in Downloads and Documents. Use tabs to keep other folders open.
-- Press **F3** to view, **F4** to edit or **F5** to copy. Same-drive moves with **F6** require turning off **Protect originals**.
-- Switch between English and Spanish without restarting. The last copy counts stay visible in the selected language. Some messages still appear in Spanish.
 
 *The screenshots show the running app with temporary test files. The Transfers image is cropped to omit test paths.*
 
