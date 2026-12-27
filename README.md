@@ -23,7 +23,7 @@ SHA-256 (ZIP) · `d52c0236ab66020d89a0ec2d34928a434aee69007f8a4afa6594d9036a568a
 
 ## Modern view: two panes to work with
 
-![Downloads on the left and Documents on the right, with Protect originals enabled.](panes-en.png)
+![Neo Commander Beta 2 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern136-en.png)
 
 - Start in Downloads and Documents. Use tabs to keep other folders open.
 - Press **F3** to view, **F4** to edit or **F5** to copy. Same-drive moves with **F6** require turning off **Protect originals**.
@@ -47,11 +47,11 @@ Here, both destinations passed the check, but only one of two items had a record
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
-*The screenshots are from earlier builds of the running app with temporary test files. The Transfers image is cropped to omit test paths.*
+*The modern-view screenshot is from Beta 2 (dev136), with 20 temporary items in each panel. The classic and Transfers screenshots are from earlier builds. The Transfers image is cropped to omit test paths.*
 
 ## Roadmap
 
-The dev136 Windows Server 2022 x64 test run passed 14 of 14 phases, 11 WPF closures and 70 automatically verified screenshots. The published executable and extracted ZIP were checked. Real hardware, physical interruptions and visual review of new captures remain pending.
+The dev136 Windows Server 2022 x64 test run passed 14 of 14 phases, 11 WPF closures and 70 automatically verified screenshots. The published executable and extracted ZIP were checked. The two new modern-view captures have been visually reviewed. Real hardware, physical interruptions and a complete visual review of the remaining captures are still pending.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.

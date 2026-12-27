@@ -23,7 +23,7 @@ SHA-256 (ZIP) · `d52c0236ab66020d89a0ec2d34928a434aee69007f8a4afa6594d9036a568a
 
 ## Vista moderna: dos paneles para trabajar
 
-![Descargas a la izquierda y Documentos a la derecha, con Proteger originales activado.](panes-es.png)
+![Neo Commander Beta 2 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern136-es.png)
 
 - Empieza en Descargas y Documentos. Usa las pestañas para mantener abiertas otras carpetas.
 - Pulsa **F3** para ver, **F4** para editar o **F5** para copiar. Para mover dentro de la misma unidad con **F6** tienes que desactivar **Proteger originales**.
@@ -47,11 +47,11 @@ En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de 
 
 Esta revisión no compara el contenido de los archivos ni recorre las subcarpetas. Comprueba por separado los archivos ya copiados.
 
-*Las capturas corresponden a revisiones anteriores de la aplicación en ejecución con archivos temporales. La de Transferencias está recortada para ocultar las rutas de prueba.*
+*La captura moderna corresponde a Beta 2 (dev136), con 20 elementos temporales en cada panel. Las capturas del modo clásico y Transferencias corresponden a revisiones anteriores. La de Transferencias está recortada para ocultar las rutas de prueba.*
 
 ## Hoja de ruta
 
-Dev136 superó 14 de 14 fases en Windows Server 2022 x64, 11 cierres WPF y 70 capturas verificadas automáticamente. Se han comprobado el ejecutable publicado y el ZIP extraído. Quedan pruebas en equipos físicos, cortes reales e inspección visual de las nuevas capturas.
+Dev136 superó 14 de 14 fases en Windows Server 2022 x64, 11 cierres WPF y 70 capturas verificadas automáticamente. Se han comprobado el ejecutable publicado y el ZIP extraído. Se han revisado visualmente las dos nuevas capturas modernas. Quedan pruebas en equipos físicos, cortes reales y revisión visual completa de las demás capturas.
 
 - **Próximo paso** · Probar la navegación externa y el cierre en Windows de escritorio, y mejorar el rendimiento en carpetas grandes.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.
