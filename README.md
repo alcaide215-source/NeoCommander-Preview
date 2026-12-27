@@ -4,9 +4,20 @@
 
 A portable, dual-pane file manager for Windows x64. Keep the source and destination side by side, protect originals by default and review interrupted copies before resuming.
 
-**Development preview · 0.7.40-dev131**
+[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
 
-This is the public home for screenshots, plans and feedback. The source stays private. There is no public download yet.
+[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
+
+Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. Keep Windows protections enabled and test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
+
+Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
+
+<details>
+<summary>Verify the download with SHA-256</summary>
+
+SHA-256 (ZIP) · `42d1a36dc7a0ba3e778bfe2b5b3dec1f009bfb76843bb9f1f3ffab28385f183e`
+
+</details>
 
 ## Two panes and ten keys
 
@@ -38,12 +49,12 @@ This check does not compare file contents or inspect nested items. Check any fil
 
 ## Roadmap
 
-The dev131 Windows Server 2022 x64 test run passed 14 of 14 phases with 63 screenshots. This was an isolated test. Real hardware and interrupted transfers still need more coverage.
+The dev132 Windows Server 2022 x64 test run passed 14 of 14 phases with 63 screenshots. This was an isolated test. Real hardware and interrupted transfers still need more coverage.
 
 - **Next** · Test conflicting filenames across batches and queues with several warnings.
 - **Recovery** · Check removable drives, network outages and power interruptions.
 - **Usability** · Review keyboard navigation, accessibility and remaining translations.
-- **Before release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide.
+- **Before stable release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide.
 
 ## Feedback
 

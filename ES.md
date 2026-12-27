@@ -4,9 +4,20 @@
 
 Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el origen y el destino a la vez, proteger los originales desde el primer momento y revisar una copia interrumpida antes de continuar.
 
-**Versión en desarrollo · 0.7.40-dev131**
+[![Descargar para Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-es.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
 
-Aquí puedes ver capturas, seguir los avances y proponer mejoras. El código sigue en privado. Aún no hay una descarga pública.
+[Notas de la beta y archivos](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta) · [Descarga directa del ZIP](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta/NeoCommander-0.7-Beta-Windows-x64.zip)
+
+Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. No incluye instalador ni firma digital. Conserva activas las protecciones de Windows y prueba con copias prescindibles. El código sigue en privado.
+
+**F12** abre Herramientas y complementos. También puedes usar el botón junto a F11. Descargas se identifica con una flecha hacia abajo y muestra su nombre al pasar el ratón.
+
+<details>
+<summary>Verificar la descarga con SHA-256</summary>
+
+SHA-256 (ZIP) · `42d1a36dc7a0ba3e778bfe2b5b3dec1f009bfb76843bb9f1f3ffab28385f183e`
+
+</details>
 
 ## Dos paneles y diez teclas
 
@@ -38,12 +49,12 @@ Esta revisión no compara el contenido de los archivos ni recorre las subcarpeta
 
 ## Hoja de ruta
 
-Dev131 superó las 14 fases de la prueba en Windows Server 2022 x64, con 63 capturas. El ensayo se hizo en un entorno aislado. Aún quedan pruebas en equipos físicos y con interrupciones reales.
+Dev132 superó las 14 fases de la prueba en Windows Server 2022 x64, con 63 capturas. El ensayo se hizo en un entorno aislado. Aún quedan pruebas en equipos físicos y con interrupciones reales.
 
 - **Próximo paso** · Probar nombres repetidos entre lotes y colas con varios avisos.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.
 - **Facilidad de uso** · Revisar el manejo por teclado, la accesibilidad y las traducciones pendientes.
-- **Antes del lanzamiento** · Publicar comparativas reproducibles cuando estén disponibles, revisar dependencias y licencias y completar la guía de uso.
+- **Antes de la versión estable** · Publicar comparativas reproducibles cuando estén disponibles, revisar dependencias y licencias y completar la guía de uso.
 
 ## Participa
 
