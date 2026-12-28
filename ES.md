@@ -4,9 +4,9 @@
 
 Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el origen y el destino a la vez, proteger los originales desde el primer momento y revisar una copia interrumpida antes de continuar.
 
-[![Descargar para Windows x64 · Neo Commander 0.7 Beta 5 (ZIP)](download-es.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev154/NeoCommander-0.7-dev154-Windows-x64.zip)
+[![Descargar para Windows x64 · Neo Commander 0.7 Beta 6 (ZIP)](download-es.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev157/NeoCommander-0.7-dev157-Windows-x64.zip)
 
-[Notas de la beta y archivos](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev154) · [Descarga directa del ZIP](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev154/NeoCommander-0.7-dev154-Windows-x64.zip)
+[Notas de la beta y archivos](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev157) · [Descarga directa del ZIP](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev157/NeoCommander-0.7-dev157-Windows-x64.zip)
 
 Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. No incluye instalador ni firma digital. SmartScreen puede mostrar un aviso de reputación. Conserva activas las protecciones de Windows, analiza el archivo y verifica su huella. Si Windows bloquea el archivo o la huella no coincide, no lo ejecutes. Prueba con copias prescindibles. El código sigue en privado.
 
@@ -14,16 +14,18 @@ Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. N
 
 **Copias en cola.** Si otro programa está escribiendo en el archivo, Neo detiene la copia. Guarda tus cambios, cierra el editor y revisa Transferencias. La reserva protege el archivo en curso. Al copiar carpetas, Neo comprueba también los archivos de las subcarpetas y se detiene si detecta una sustitución. Si al reanudar o cancelar una transferencia Neo no puede confirmar la carpeta de destino registrada, detiene el lote y puede conservar un archivo parcial. En Historial, pulsa **Comprobar temporal** para consultar si el identificador y la fecha de creación siguen coincidiendo. La comprobación no valida el contenido ni reanuda la copia.
 
+**Comparar byte a byte.** Marca dos archivos en un panel o uno en cada panel. En el menú de acciones elige **Comparar byte a byte**. Neo muestra la posición de la primera diferencia, contando desde 1. Esc cancela la lectura. Si uno termina antes, indica el primer byte que falta. No cambia los archivos.
+
 <details>
 <summary>Verificar la descarga con SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `18fc026564da821d437eba1d815a8d79e7c047829d333c15d51b745131a75914`
+SHA-256 (NeoCommander.exe) · `e229ae7571f06e22653b9409865a3a6bf4db0f6a4d72034d1d1007fe32d99cfe`
 
-SHA-256 (ZIP) · `53a21ee133b5e52886841e5690022df64b2970b325ada6118e3cf4edf812b8bb`
+SHA-256 (ZIP) · `c3052e1e4912b78bf49d7ae238f4fc2a595dc22bc0995e2d0250f491239cddc4`
 
 </details>
 
-**Descarga actual · 0.7 Beta 5 (dev154).** [Beta anterior](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta4).
+**Descarga actual · 0.7 Beta 6 (dev157).** [Beta anterior](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev154).
 
 **Perfil y selección**
 
@@ -33,7 +35,7 @@ Al recibir una petición de otra aplicación, Neo evita reutilizar una selecció
 
 ## Vista moderna: dos paneles para trabajar
 
-![Neo Commander dev154 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern154-es.png)
+![Neo Commander dev157 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern157-es.png)
 
 **¿Te faltan archivos en una copia?** En Más, elige Comprobar copias por contenido. Puedes localizar archivos renombrados y guardar un inventario para comprobarlos cuando el original ya no esté conectado.
 
@@ -45,7 +47,7 @@ Al recibir una petición de otra aplicación, Neo evita reutilizar una selecció
 
 ¿Usabas gestores de archivos en MS-DOS? Pulsa **F11** o **Clásico** para ver las columnas sobre fondo azul y la selección en cian. La fila inferior muestra las acciones de **F1 a F10**. Usa **Tab** para cambiar de lado. **F9** abre el menú y **F10** pregunta antes de salir.
 
-![Vista clásica en español con dos carpetas de prueba y la barra de teclas](classic154-es.png)
+![Vista clásica en español con dos carpetas de prueba y la barra de teclas](classic157-es.png)
 
 Pulsa **F11** otra vez para recuperar la vista moderna sin perder tu selección. La preferencia se guarda en tu perfil. Los nombres se ordenan por número, así que Track 2 aparece antes que Track 10.
 
@@ -59,11 +61,11 @@ En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de 
 
 Esta revisión no compara el contenido de los archivos ni recorre las subcarpetas. Comprueba por separado los archivos ya copiados.
 
-*Las capturas moderna y clásica proceden de dev154 con datos temporales. Transferencias corresponde a una versión anterior.*
+*Las capturas moderna y clásica proceden de dev157 con datos temporales. Transferencias corresponde a una versión anterior.*
 
 ## Hoja de ruta
 
-Dev154 superó 20 de 20 fases en Windows Server 2022 x64, con 17 cierres de ventanas y 94 capturas. Quedan pendientes las pruebas de escritorio y los cortes físicos.
+Dev157 superó 20 de 20 fases en Windows Server 2022 x64, con 17 cierres de ventanas y 96 capturas. Quedan pendientes las pruebas de escritorio y los cortes físicos.
 
 - **Próximo paso** · Probar la navegación externa y el cierre en Windows de escritorio, y mejorar el rendimiento en carpetas grandes.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.
