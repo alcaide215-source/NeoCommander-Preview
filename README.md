@@ -4,9 +4,9 @@
 
 A portable, dual-pane file manager for Windows x64. Keep the source and destination side by side, protect originals by default and review interrupted copies before resuming.
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta2/NeoCommander-0.7-Beta2-dev136-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta3/NeoCommander-0.7-dev147-Windows-x64.zip)
 
-[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta2) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta2/NeoCommander-0.7-Beta2-dev136-Windows-x64.zip)
+[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta3) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta3/NeoCommander-0.7-dev147-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
@@ -15,15 +15,17 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (ZIP) · `d52c0236ab66020d89a0ec2d34928a434aee69007f8a4afa6594d9036a568a0b`
+SHA-256 (ZIP) · `10d93759dda47d095eb9a832fc0456f771086528bafd09def71a53811e1b89fb`
 
 </details>
 
-**Current download: 0.7 Beta 2 (dev136).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta).
+**Current download: 0.7 Beta 3 (dev147).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta2).
 
 ## Modern view: two panes to work with
 
-![Neo Commander Beta 2 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern136-en.png)
+![Neo Commander Beta 3 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern147-en.png)
+
+**Missing files in a backup?** Choose More → Check copies by content. Find renamed files and save an inventory for checks when the original drive is disconnected.
 
 - Start in Downloads and Documents. Use tabs to keep other folders open.
 - Press **F3** to view, **F4** to edit or **F5** to copy. Same-drive moves with **F6** require turning off **Protect originals**.
@@ -33,7 +35,7 @@ SHA-256 (ZIP) · `d52c0236ab66020d89a0ec2d34928a434aee69007f8a4afa6594d9036a568a
 
 Remember managing files in DOS? Press **F11** or choose **Classic** for a blue background, cyan selection and a clickable **F1 to F10** bar. Press **Tab** to switch panes. **F9** opens the menu and **F10** asks before closing.
 
-![Classic view with two temporary folders and the function key bar](classic-en.png)
+![Classic view with two temporary folders and the function key bar](classic147-en.png)
 
 Press **F11** again to return to the modern view with your selection intact. Your profile remembers the view. Natural sorting puts Track 2 before Track 10.
 
@@ -47,16 +49,16 @@ Here, both destinations passed the check, but only one of two items had a record
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
-*The modern-view screenshot is from Beta 2 (dev136), with 20 temporary items in each panel. The classic and Transfers screenshots are from earlier builds. The Transfers image is cropped to omit test paths.*
+*Modern and classic views show dev147 with temporary files. Transfers shows an earlier version.*
 
 ## Roadmap
 
-The dev136 Windows Server 2022 x64 test run passed 14 of 14 phases, 11 WPF closures and 70 automatically verified screenshots. The published executable and extracted ZIP were checked. The two new modern-view captures have been visually reviewed. Real hardware, physical interruptions and a complete visual review of the remaining captures are still pending.
+Dev147 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 94 screenshots. Desktop and physical power loss testing are pending.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
 - **Usability** · Review keyboard navigation, accessibility and remaining translations.
-- **Before stable release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide.
+- **Before stable release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide. Verify the publisher signature and timestamp, then test the download with SmartScreen and Defender enabled.
 
 ## Feedback
 
