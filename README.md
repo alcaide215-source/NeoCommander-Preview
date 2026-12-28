@@ -4,26 +4,36 @@
 
 A portable, dual-pane file manager for Windows x64. Keep the source and destination side by side, protect originals by default and review interrupted copies before resuming.
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta3/NeoCommander-0.7-dev147-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 0.7 Beta 5 (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev154/NeoCommander-0.7-dev154-Windows-x64.zip)
 
-[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta3) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-beta3/NeoCommander-0.7-dev147-Windows-x64.zip)
+[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev154) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev154/NeoCommander-0.7-dev154-Windows-x64.zip)
 
-Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
+Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
+
+**Queued copies.** If another app is writing to a file, Neo stops the copy. Save your changes, close the editor and review Transfers. The reservation protects the current file. For folders, Neo also checks nested files and stops if it detects a replacement. If Neo cannot confirm the recorded destination folder while resuming or cancelling a transfer, it stops the batch and may keep a partial file. Choose **Check temporary file** in History to compare its ID and creation time. This does not verify contents or restart the copy.
 
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (ZIP) · `10d93759dda47d095eb9a832fc0456f771086528bafd09def71a53811e1b89fb`
+SHA-256 (NeoCommander.exe) · `18fc026564da821d437eba1d815a8d79e7c047829d333c15d51b745131a75914`
+
+SHA-256 (ZIP) · `53a21ee133b5e52886841e5690022df64b2970b325ada6118e3cf4edf812b8bb`
 
 </details>
 
-**Current download: 0.7 Beta 3 (dev147).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta2).
+**Current download · 0.7 Beta 5 (dev154).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-beta4).
+
+**Profile and selection**
+
+The ZIP edition retains portable settings. MSIX preparation is tested separately. This download contains only the ZIP edition.
+
+Neo checks the folder and item IDs, type, time and size before reusing a selection. If identity cannot be verified it shows the folder without selecting a file. Press Ctrl+R to refresh a stale list. This does not read file contents or prevent later changes.
 
 ## Modern view: two panes to work with
 
-![Neo Commander Beta 3 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern147-en.png)
+![Neo Commander dev154 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern154-en.png)
 
 **Missing files in a backup?** Choose More → Check copies by content. Find renamed files and save an inventory for checks when the original drive is disconnected.
 
@@ -35,7 +45,7 @@ SHA-256 (ZIP) · `10d93759dda47d095eb9a832fc0456f771086528bafd09def71a53811e1b89
 
 Remember managing files in DOS? Press **F11** or choose **Classic** for a blue background, cyan selection and a clickable **F1 to F10** bar. Press **Tab** to switch panes. **F9** opens the menu and **F10** asks before closing.
 
-![Classic view with two temporary folders and the function key bar](classic147-en.png)
+![Classic view with two temporary folders and the function key bar](classic154-en.png)
 
 Press **F11** again to return to the modern view with your selection intact. Your profile remembers the view. Natural sorting puts Track 2 before Track 10.
 
@@ -49,11 +59,11 @@ Here, both destinations passed the check, but only one of two items had a record
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
-*Modern and classic views show dev147 with temporary files. Transfers shows an earlier version.*
+*Modern and classic views show dev154 with temporary files. Transfers shows an earlier version.*
 
 ## Roadmap
 
-Dev147 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 94 screenshots. Desktop and physical power loss testing are pending.
+Dev154 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 94 screenshots. Desktop and physical power loss testing are pending.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
