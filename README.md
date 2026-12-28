@@ -4,9 +4,11 @@
 
 A portable, dual-pane file manager for Windows x64. Keep the source and destination side by side, protect originals by default and review interrupted copies before resuming.
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta 6 (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev157/NeoCommander-0.7-dev157-Windows-x64.zip)
+![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev157) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev157/NeoCommander-0.7-dev157-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 0.7 Beta 7 (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
+
+[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
@@ -19,13 +21,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `e229ae7571f06e22653b9409865a3a6bf4db0f6a4d72034d1d1007fe32d99cfe`
+SHA-256 (NeoCommander.exe) · `d979051f15b4a8c407fd85b43693bd241afe3ecc4edfb148473f187bbf82c72d`
 
-SHA-256 (ZIP) · `c3052e1e4912b78bf49d7ae238f4fc2a595dc22bc0995e2d0250f491239cddc4`
+SHA-256 (ZIP) · `b3416156831d20363c51dfdb1301d54a641a903857e95311b4ac74d537e8ccbe`
 
 </details>
 
-**Current download · 0.7 Beta 6 (dev157).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev154).
+**Current download · 0.7 Beta 7 (dev164).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev157).
 
 **Profile and selection**
 
@@ -34,8 +36,6 @@ The ZIP edition retains portable settings. MSIX preparation is tested separately
 Neo checks the folder and item IDs, type, time and size before reusing a selection. If identity cannot be verified it shows the folder without selecting a file. Press Ctrl+R to refresh a stale list. This does not read file contents or prevent later changes.
 
 ## Modern view: two panes to work with
-
-![Neo Commander dev157 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern157-en.png)
 
 **Missing files in a backup?** Choose More → Check copies by content. Find renamed files and save an inventory for checks when the original drive is disconnected.
 
@@ -47,7 +47,7 @@ Neo checks the folder and item IDs, type, time and size before reusing a selecti
 
 Remember managing files in DOS? Press **F11** or choose **Classic** for a blue background, cyan selection and a clickable **F1 to F10** bar. Press **Tab** to switch panes. **F9** opens the menu and **F10** asks before closing.
 
-![Classic view with two temporary folders and the function key bar](classic157-en.png)
+![Classic view with two temporary folders and the function key bar](classic164-en.png)
 
 Press **F11** again to return to the modern view with your selection intact. Your profile remembers the view. Natural sorting puts Track 2 before Track 10.
 
@@ -59,13 +59,15 @@ Recovered batches stay paused. In **Transfers**, choose **Verify queue without c
 
 Here, both destinations passed the check, but only one of two items had a recorded identity. A replacement with the same size and timestamp could go unnoticed. You can defer the second batch or review its originals and confirm. Resuming runs the check again.
 
+New in Beta 7: enable **Needs review only** and press Enter or **Show batch** to jump to a batch in its original position. Resume checks the entire queue, including hidden batches.
+
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
-*Modern and classic views show dev157 with temporary files. Transfers shows an earlier version.*
+*Modern and classic views show dev164 with temporary files. Transfers shows an earlier version.*
 
 ## Roadmap
 
-Dev157 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 96 screenshots. Desktop and physical power loss testing are pending.
+Dev164 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 96 screenshots. Desktop and physical power loss testing are pending.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
