@@ -6,11 +6,13 @@ A portable, dual-pane file manager for Windows x64. Keep the source and destinat
 
 ![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta 7 (ZIP)](download-en.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 0.7 Beta 8 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
 
-[Beta notes and files](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164) · [Direct ZIP download](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
+[Beta notes and files](beta-8/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
+
+**New in Beta 8 · Browse archives in place.** Click a ZIP or press Enter to browse it in the current pane. Ctrl+click selects the archive itself. Backspace goes up one level, Esc returns to your folder and F5 extracts the selected entries after confirmation. The other pane stays available.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
@@ -21,13 +23,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `d979051f15b4a8c407fd85b43693bd241afe3ecc4edfb148473f187bbf82c72d`
+SHA-256 (NeoCommander.exe) · `b32475c4bcd9ca6e4f5e6bac94b3d7b21072540682792a99d5e461caec4af591`
 
-SHA-256 (ZIP) · `b3416156831d20363c51dfdb1301d54a641a903857e95311b4ac74d537e8ccbe`
+SHA-256 (ZIP) · `b4b0fd1196699eaadf4701b5cba06de2a002f0d8c9dbc5c31735172bb31a4ace`
 
 </details>
 
-**Current download · 0.7 Beta 7 (dev164).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev157).
+**Current download · 0.7 Beta 8 (dev301).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164).
 
 **Profile and selection**
 
@@ -59,7 +61,7 @@ Recovered batches stay paused. In **Transfers**, choose **Verify queue without c
 
 Here, both destinations passed the check, but only one of two items had a recorded identity. A replacement with the same size and timestamp could go unnoticed. You can defer the second batch or review its originals and confirm. Resuming runs the check again.
 
-New in Beta 7: enable **Needs review only** and press Enter or **Show batch** to jump to a batch in its original position. Resume checks the entire queue, including hidden batches.
+Enable **Needs review only** and press Enter or **Show batch** to jump to a batch in its original position. Resume checks the entire queue, including hidden batches.
 
 This check does not compare file contents or inspect nested items. Check any files already copied separately.
 
@@ -67,7 +69,7 @@ This check does not compare file contents or inspect nested items. Check any fil
 
 ## Roadmap
 
-Dev164 passed 20 of 20 phases on Windows Server 2022 x64, with 17 window closures and 96 screenshots. Desktop and physical power loss testing are pending.
+Dev301 passed all 20 local Windows x64 phases, with 17 window closures and 160 screenshots. Hardware and power loss testing remains incomplete.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.

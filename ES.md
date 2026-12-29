@@ -6,11 +6,13 @@ Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el orig
 
 ![Neo Commander dev164 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern164-es.png)
 
-[![Descargar para Windows x64 · Neo Commander 0.7 Beta 7 (ZIP)](download-es.svg)](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
+[![Descargar para Windows x64 · Neo Commander 0.7 Beta 8 (ZIP)](download-es.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
 
-[Notas de la beta y archivos](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164) · [Descarga directa del ZIP](https://github.com/alcaide215-source/NeoCommander-Preview/releases/download/v0.7-dev164/NeoCommander-0.7-dev164-Windows-x64.zip)
+[Notas de la beta y archivos](beta-8/README.md) · [Descarga directa del ZIP](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
 
 Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. No incluye instalador ni firma digital. SmartScreen puede mostrar un aviso de reputación. Conserva activas las protecciones de Windows, analiza el archivo y verifica su huella. Si Windows bloquea el archivo o la huella no coincide, no lo ejecutes. Prueba con copias prescindibles. El código sigue en privado.
+
+**Nuevo en la Beta 8 · Comprimidos dentro del panel.** Haz clic en un ZIP o pulsa Intro para ver su contenido en el panel actual. Ctrl+clic marca el comprimido. Retroceso sube un nivel, Esc vuelve a tu carpeta y F5 permite confirmar la extracción de lo seleccionado. El otro panel sigue disponible.
 
 **F12** abre Herramientas y complementos. También puedes usar el botón junto a F11. Descargas se identifica con una flecha hacia abajo y muestra su nombre al pasar el ratón.
 
@@ -21,13 +23,13 @@ Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. N
 <details>
 <summary>Verificar la descarga con SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `d979051f15b4a8c407fd85b43693bd241afe3ecc4edfb148473f187bbf82c72d`
+SHA-256 (NeoCommander.exe) · `b32475c4bcd9ca6e4f5e6bac94b3d7b21072540682792a99d5e461caec4af591`
 
-SHA-256 (ZIP) · `b3416156831d20363c51dfdb1301d54a641a903857e95311b4ac74d537e8ccbe`
+SHA-256 (ZIP) · `b4b0fd1196699eaadf4701b5cba06de2a002f0d8c9dbc5c31735172bb31a4ace`
 
 </details>
 
-**Descarga actual · 0.7 Beta 7 (dev164).** [Beta anterior](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev157).
+**Descarga actual · 0.7 Beta 8 (dev301).** [Beta anterior](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164).
 
 **Perfil y selección**
 
@@ -59,7 +61,7 @@ Los lotes recuperados quedan en pausa. En **Transferencias**, pulsa **Verificar 
 
 En este ejemplo, los dos destinos han pasado la comprobación, pero solo uno de los dos elementos tenía una identidad guardada. Si alguien sustituyó el otro por un archivo del mismo tamaño y fecha, el cambio podría pasar inadvertido. Puedes aplazar el segundo lote o revisar sus originales y confirmar. Al continuar, Neo Commander repite la comprobación.
 
-Nuevo en Beta 7: marca **Solo por revisar** y pulsa Intro o **Ver lote** para localizarlo en su posición original. Continuar comprueba también los lotes ocultos.
+Marca **Solo por revisar** y pulsa Intro o **Ver lote** para localizarlo en su posición original. Continuar comprueba también los lotes ocultos.
 
 Esta revisión no compara el contenido de los archivos ni recorre las subcarpetas. Comprueba por separado los archivos ya copiados.
 
@@ -67,7 +69,7 @@ Esta revisión no compara el contenido de los archivos ni recorre las subcarpeta
 
 ## Hoja de ruta
 
-Dev164 superó 20 de 20 fases en Windows Server 2022 x64, con 17 cierres de ventanas y 96 capturas. Quedan pendientes las pruebas de escritorio y los cortes físicos.
+Dev301 superó las 20 fases locales en Windows x64, con 17 cierres de ventanas y 160 capturas. Quedan pendientes pruebas en más equipos y cortes físicos de alimentación.
 
 - **Próximo paso** · Probar la navegación externa y el cierre en Windows de escritorio, y mejorar el rendimiento en carpetas grandes.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.

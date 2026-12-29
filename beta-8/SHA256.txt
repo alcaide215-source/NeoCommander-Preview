@@ -1,0 +1,2 @@
+b4b0fd1196699eaadf4701b5cba06de2a002f0d8c9dbc5c31735172bb31a4ace  NeoCommander-0.7-dev301-Windows-x64.zip
+b32475c4bcd9ca6e4f5e6bac94b3d7b21072540682792a99d5e461caec4af591  NeoCommander.exe
