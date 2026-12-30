@@ -6,13 +6,15 @@ A portable, dual-pane file manager for Windows x64. Keep the source and destinat
 
 ![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[![Download for Windows x64 · Neo Commander 0.7 Beta 8 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 1.0 Beta 9 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
 
-[Beta notes and files](beta-8/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-8/NeoCommander-0.7-dev301-Windows-x64.zip)
+[Beta notes and files](beta-9/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
-**New in Beta 8 · Browse archives in place.** Click a ZIP or press Enter to browse it in the current pane. Ctrl+click selects the archive itself. Backspace goes up one level, Esc returns to your folder and F5 extracts the selected entries after confirmation. The other pane stays available.
+**Beta 9 · dev405.** Open an archive in the current pane and press **F3** to read a text file. **F4** edits text and **F5** extracts the selection. Supported ZIP, 7z and RAR archives prompt for a password when needed. The download contains a single executable with the archive engine built in.
+
+This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.0.0.405** and the SHA-256 digest to identify this build.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
@@ -23,13 +25,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `b32475c4bcd9ca6e4f5e6bac94b3d7b21072540682792a99d5e461caec4af591`
+SHA-256 (NeoCommander.exe) · `7e19c274c3751b058a5118b2b304a801ed57c3f037ae054a7f42fd7b498caebd`
 
-SHA-256 (ZIP) · `b4b0fd1196699eaadf4701b5cba06de2a002f0d8c9dbc5c31735172bb31a4ace`
+SHA-256 (ZIP) · `74ae9bd74c13693f7293b48464aecd43b2e00ac67ea2bb59a8554290ddfa699b`
 
 </details>
 
-**Current download · 0.7 Beta 8 (dev301).** [Previous beta](https://github.com/alcaide215-source/NeoCommander-Preview/releases/tag/v0.7-dev164).
+**Current download · 1.0 Beta 9 (dev405).** [Previous beta](beta-8/README.md).
 
 **Profile and selection**
 
@@ -69,7 +71,7 @@ This check does not compare file contents or inspect nested items. Check any fil
 
 ## Roadmap
 
-Dev301 passed all 20 local Windows x64 phases, with 17 window closures and 160 screenshots. Hardware and power loss testing remains incomplete.
+The final local Windows x64 run passed all 20 phases, with 162 screenshots and 17 window closure checks. Two earlier copy tests timed out, one during simulated device removal. The reruns passed. The cause remains open. Test with disposable copies and keep your originals.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
