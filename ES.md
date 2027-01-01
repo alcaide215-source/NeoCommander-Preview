@@ -6,15 +6,23 @@ Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el orig
 
 ![Neo Commander dev164 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern164-es.png)
 
-[![Descargar para Windows x64 · Neo Commander 1.0 Beta 9 (ZIP)](download-es.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
+[![Descargar para Windows x64 · Neo Commander 1.1 Beta 10 (ZIP)](download-es.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
 
-[Notas de la beta y archivos](beta-9/README.md) · [Descarga directa del ZIP](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
+[Notas de la beta y archivos](beta-10/README.md) · [Descarga directa del ZIP](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
 
 Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. No incluye instalador ni firma digital. SmartScreen puede mostrar un aviso de reputación. Conserva activas las protecciones de Windows, analiza el archivo y verifica su huella. Si Windows bloquea el archivo o la huella no coincide, no lo ejecutes. Prueba con copias prescindibles. El código sigue en privado.
 
-**Beta 9 · dev405.** Abre un comprimido en el panel y pulsa **F3** para leer un TXT. **F4** permite editar texto y **F5** extrae la selección. Los formatos ZIP, 7z y RAR compatibles piden la contraseña cuando hace falta. El ZIP de descarga contiene un único ejecutable con el motor integrado.
+**Beta 10 · dev408.** La nueva barra reúne 13 acciones. Puedes ocultarla o recuperarla en **Más → Barra de acciones**.
 
-El EXE es el mismo que se probó en privado. Por eso F1 conserva la frase «Distribución privada». Para identificar esta beta pública, comprueba la versión **1.0.0.405** y la huella SHA-256.
+- **Espacio** abre la foto en el otro panel. Pulsa una miniatura para cambiar la selección.
+- **Alt+F10** muestra el árbol y sigue la carpeta activa. **Esc** recupera el segundo listado.
+- **Supr**, **F8** o el menú contextual permiten enviar un solo elemento local a la Papelera. Requiere desactivar «Proteger originales» y confirmar la ruta. Cancela si Windows propone borrarlo definitivamente.
+
+La integración con Windows es opcional. En **Ctrl+, → General → Integración con Windows** puedes configurar Win+E mientras Neo Commander está abierto. Usa una carpeta estable antes de activarlo. Las pruebas simularon la entrega a la Papelera. Quedan pendientes el borrado real y la prueba en Windows limpio.
+
+Abre un comprimido en el panel y pulsa **F3** para leer un TXT. **F4** permite editar texto y **F5** extrae la selección. Los formatos ZIP, 7z y RAR compatibles piden la contraseña cuando hace falta. El ZIP de descarga contiene un único ejecutable con el motor integrado.
+
+El EXE es el mismo que se probó en privado. Por eso F1 conserva la frase «Distribución privada». Para identificar esta beta pública, comprueba la versión **1.1.0.408** y la huella SHA-256.
 
 **F12** abre Herramientas y complementos. También puedes usar el botón junto a F11. Descargas se identifica con una flecha hacia abajo y muestra su nombre al pasar el ratón.
 
@@ -25,13 +33,13 @@ El EXE es el mismo que se probó en privado. Por eso F1 conserva la frase «Dist
 <details>
 <summary>Verificar la descarga con SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `7e19c274c3751b058a5118b2b304a801ed57c3f037ae054a7f42fd7b498caebd`
+SHA-256 (NeoCommander.exe) · `dd7f74f5f9da428b744f310ecd96a0cb26a1c7871752fd3c31f347e8546bb81a`
 
-SHA-256 (ZIP) · `74ae9bd74c13693f7293b48464aecd43b2e00ac67ea2bb59a8554290ddfa699b`
+SHA-256 (ZIP) · `86f6877364f693d9c4b6f763213d30b32d93515971c33a9864f298e0b45acd79`
 
 </details>
 
-**Descarga actual · 1.0 Beta 9 (dev405).** [Beta anterior](beta-8/README.md).
+**Descarga actual · 1.1 Beta 10 (dev408).** [Beta anterior](beta-9/README.md).
 
 **Perfil y selección**
 
@@ -71,7 +79,7 @@ Esta revisión no compara el contenido de los archivos ni recorre las subcarpeta
 
 ## Hoja de ruta
 
-La última prueba local de dev405 superó las 20 fases en Windows x64, con 162 capturas y 17 comprobaciones de cierre. Dos ensayos anteriores de copia agotaron el tiempo, uno durante la retirada simulada de un dispositivo. Las repeticiones pasaron. La causa sigue pendiente de diagnóstico. Prueba con copias prescindibles y conserva tus originales.
+La última prueba local de dev408 superó las 20 fases en Windows x64, con 162 capturas y 17 comprobaciones de cierre. Dos ensayos anteriores de copia agotaron el tiempo, uno durante la retirada simulada de un dispositivo. Las repeticiones pasaron. La causa sigue pendiente de diagnóstico. Prueba con copias prescindibles y conserva tus originales.
 
 - **Próximo paso** · Probar la navegación externa y el cierre en Windows de escritorio, y mejorar el rendimiento en carpetas grandes.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.

@@ -6,15 +6,23 @@ A portable, dual-pane file manager for Windows x64. Keep the source and destinat
 
 ![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[![Download for Windows x64 · Neo Commander 1.0 Beta 9 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 1.1 Beta 10 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
 
-[Beta notes and files](beta-9/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-9/NeoCommander-1.0-dev405-Windows-x64.zip)
+[Beta notes and files](beta-10/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
-**Beta 9 · dev405.** Open an archive in the current pane and press **F3** to read a text file. **F4** edits text and **F5** extracts the selection. Supported ZIP, 7z and RAR archives prompt for a password when needed. The download contains a single executable with the archive engine built in.
+**Beta 10 · dev408.** The new bar brings together 13 actions. Use **More → Action bar** to hide or restore it.
 
-This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.0.0.405** and the SHA-256 digest to identify this build.
+- Press **Space** to preview a photo in the other pane. Click a thumbnail to change the selection.
+- **Alt+F10** shows a folder tree that follows the active folder. **Esc** restores the second file list.
+- **Delete**, **F8** or the context menu can send a single local item to the Recycle Bin. Clear “Protect originals” and confirm the path. Cancel if Windows offers permanent deletion.
+
+Windows integration is optional. Open **Ctrl+, → General → Windows integration** to configure Win+E while Neo Commander is running. Choose a stable location for the executable first. Tests simulated the final Recycle Bin operation. Real deletion and a clean Windows installation remain untested.
+
+Open an archive in the current pane and press **F3** to read a text file. **F4** edits text and **F5** extracts the selection. Supported ZIP, 7z and RAR archives prompt for a password when needed. The download contains a single executable with the archive engine built in.
+
+This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.1.0.408** and the SHA-256 digest to identify this build.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
@@ -25,13 +33,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `7e19c274c3751b058a5118b2b304a801ed57c3f037ae054a7f42fd7b498caebd`
+SHA-256 (NeoCommander.exe) · `dd7f74f5f9da428b744f310ecd96a0cb26a1c7871752fd3c31f347e8546bb81a`
 
-SHA-256 (ZIP) · `74ae9bd74c13693f7293b48464aecd43b2e00ac67ea2bb59a8554290ddfa699b`
+SHA-256 (ZIP) · `86f6877364f693d9c4b6f763213d30b32d93515971c33a9864f298e0b45acd79`
 
 </details>
 
-**Current download · 1.0 Beta 9 (dev405).** [Previous beta](beta-8/README.md).
+**Current download · 1.1 Beta 10 (dev408).** [Previous beta](beta-9/README.md).
 
 **Profile and selection**
 
