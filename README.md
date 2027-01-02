@@ -6,15 +6,18 @@ A portable, dual-pane file manager for Windows x64. Keep the source and destinat
 
 ![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[![Download for Windows x64 · Neo Commander 1.1 Beta 10 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 1.2 Beta 11 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
 
-[Beta notes and files](beta-10/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-10/NeoCommander-1.1-dev408-Windows-x64.zip)
+[Beta notes and files](beta-11/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
 
 Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
-**Beta 10 · dev408.** The new bar brings together 13 actions. Use **More → Action bar** to hide or restore it.
+**Beta 11 · dev440.** Press **Space** on a photo and choose **Mark photos**. Tick boxes to select files and click thumbnails to preview other images. **F5** copies the marked files. Click **Done** to finish.
 
-- Press **Space** to preview a photo in the other pane. Click a thumbnail to change the selection.
+- The action bar adapts to your selection. Right-click a file to find **Open with…** just below **Open**.
+- In **Selection**, paste a list of names, assign color labels or browse selected folders together. Labels work on local NTFS drives. In portable mode they last for one session.
+- Use **More → Files and folders** in the original folder to undo the last batch rename in the same session.
+- Right-click a tab to switch folders or review duplicate tabs in that pane.
 - **Alt+F10** shows a folder tree that follows the active folder. **Esc** restores the second file list.
 - **Delete**, **F8** or the context menu can send a single local item to the Recycle Bin. Clear “Protect originals” and confirm the path. Cancel if Windows offers permanent deletion.
 
@@ -22,7 +25,7 @@ Windows integration is optional. Open **Ctrl+, → General → Windows integrati
 
 Open an archive in the current pane and press **F3** to read a text file. **F4** edits text and **F5** extracts the selection. Supported ZIP, 7z and RAR archives prompt for a password when needed. The download contains a single executable with the archive engine built in.
 
-This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.1.0.408** and the SHA-256 digest to identify this build.
+This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.2.0.440** and the SHA-256 digest to identify this build.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
@@ -33,13 +36,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `dd7f74f5f9da428b744f310ecd96a0cb26a1c7871752fd3c31f347e8546bb81a`
+SHA-256 (NeoCommander.exe) · `5d17534e91693eef3947c002ec9b937c286733b63a23c34e85968fac5834b765`
 
-SHA-256 (ZIP) · `86f6877364f693d9c4b6f763213d30b32d93515971c33a9864f298e0b45acd79`
+SHA-256 (ZIP) · `c62af267a27e690b4ec150ffb03d6003dd4afbbf302898305288a8fc6ade7b84`
 
 </details>
 
-**Current download · 1.1 Beta 10 (dev408).** [Previous beta](beta-9/README.md).
+**Current download · 1.2 Beta 11 (dev440).** [Previous beta](beta-10/README.md).
 
 **Profile and selection**
 
@@ -79,7 +82,7 @@ This check does not compare file contents or inspect nested items. Check any fil
 
 ## Roadmap
 
-The final local Windows x64 run passed all 20 phases, with 162 screenshots and 17 window closure checks. Two earlier copy tests timed out, one during simulated device removal. The reruns passed. The cause remains open. Test with disposable copies and keep your originals.
+The final local Windows x64 run passed all 20 phases, with 162 screenshots and 17 window closure checks. In an earlier beta, two copy tests timed out, one during simulated device removal. The reruns passed. The cause remains open. Test with disposable copies and keep your originals.
 
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
