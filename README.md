@@ -6,13 +6,21 @@ A portable, dual-pane file manager for Windows x64. Keep the source and destinat
 
 ![Neo Commander dev164 modern view: two panels, each with folders, PDF, image, ZIP, audio and text files. Original protection is enabled.](modern164-en.png)
 
-[![Download for Windows x64 · Neo Commander 1.2 Beta 11 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
+[![Download for Windows x64 · Neo Commander 1.2 (ZIP)](download-en.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/1.2/NeoCommander-1.2-Windows-x64.zip)
 
-[Beta notes and files](beta-11/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
+[Stable release notes](1.2/README.md) · [Direct ZIP download](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/1.2/NeoCommander-1.2-Windows-x64.zip)
 
-Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable beta is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
+Extract the entire ZIP and open `NeoCommander.exe`. Requires .NET Framework 4.8. This portable release is unsigned. SmartScreen may show a reputation warning. Keep Windows protections enabled, scan the file and verify its checksum. If Windows blocks it or the checksum differs, do not run it. Test with disposable copies. The source code stays private. Press Ctrl+Alt+L to choose English.
 
-**Beta 11 · dev440.** Press **Space** on a photo and choose **Mark photos**. Tick boxes to select files and click thumbnails to preview other images. **F5** copies the marked files. Click **Done** to finish.
+**What's new in Neo Commander 1.2**
+
+- **Ctrl+V** saves a screenshot as PNG or text as TXT on local NTFS. Enter a name and confirm. Copied files still take precedence.
+- Click a column and **Shift+click** another to break ties. Try extension followed by date. Repeat on the second column to reverse it.
+- **Space → Gallery** displays 24 photos per page at their original proportions. Choose a thumbnail to preview it in the other pane.
+- Open **More → Tools → Space usage** to explore the folder map. In **Large files**, select a file and choose **Show in pane**. Each scan covers up to 10,000 local NTFS entries.
+- **Ctrl+Z** and **Ctrl+Y** undo and redo the last transfer of up to 500 regular local NTFS files during the current session. Folders and mixed batches are excluded. Clear **Protect originals** for these actions and review paths before confirming. Undoing a copy moves it to a “Neo Recuperacion” folder at the destination, where it still takes up space. You can restore it manually after your session ends.
+
+Press **Space** on a photo and choose **Mark photos**. Tick boxes to select files and click thumbnails to preview other images. **F5** copies the marked files. Click **Done** to finish.
 
 - The action bar adapts to your selection. Right-click a file to find **Open with…** just below **Open**.
 - In **Selection**, paste a list of names, assign color labels or browse selected folders together. Labels work on local NTFS drives. In portable mode they last for one session.
@@ -25,7 +33,7 @@ Windows integration is optional. Open **Ctrl+, → General → Windows integrati
 
 Open an archive in the current pane and press **F3** to read a text file. **F4** edits text and **F5** extracts the selection. Supported ZIP, 7z and RAR archives prompt for a password when needed. The download contains a single executable with the archive engine built in.
 
-This public beta uses the exact executable tested privately, so F1 still says “Private distribution”. Check file version **1.2.0.440** and the SHA-256 digest to identify this build.
+Press **F1** for the stable 1.2 (442) guide.
 
 Press **F12** or click the button beside F11 to open Tools and add-ons. Hover over the down arrow icon to identify Downloads.
 
@@ -36,13 +44,13 @@ Press **F12** or click the button beside F11 to open Tools and add-ons. Hover ov
 <details>
 <summary>Verify the download with SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `5d17534e91693eef3947c002ec9b937c286733b63a23c34e85968fac5834b765`
+SHA-256 (NeoCommander.exe) · `a8a42f601ed96a7af37d2077fd001fd53eac5fed397d6b2f80da37bd4bcf3e40`
 
-SHA-256 (ZIP) · `c62af267a27e690b4ec150ffb03d6003dd4afbbf302898305288a8fc6ade7b84`
+SHA-256 (ZIP) · `8cfe95fb8f1586b5f3e2200cbd659381c7d571c499b1baf9bf2a0b057dd9845a`
 
 </details>
 
-**Current download · 1.2 Beta 11 (dev440).** [Previous beta](beta-10/README.md).
+**Current download · 1.2.0.442.** [Previous beta](beta-11/README.md).
 
 **Profile and selection**
 
@@ -87,7 +95,7 @@ The final local Windows x64 run passed all 20 phases, with 162 screenshots and 1
 - **Next** · Test external navigation and shutdown on desktop Windows, and improve large-folder performance.
 - **Recovery** · Check removable drives, network outages and power interruptions.
 - **Usability** · Review keyboard navigation, accessibility and remaining translations.
-- **Before stable release** · Publish reproducible comparisons when available, review dependencies and licenses, and finish the user guide. Verify the publisher signature and timestamp, then test the download with SmartScreen and Defender enabled.
+- **Distribution** · The portable edition remains unsigned. A clean Windows installation test is pending.
 
 ## Feedback
 

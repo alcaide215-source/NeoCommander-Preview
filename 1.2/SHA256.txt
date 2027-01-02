@@ -1,0 +1,2 @@
+8cfe95fb8f1586b5f3e2200cbd659381c7d571c499b1baf9bf2a0b057dd9845a  NeoCommander-1.2-Windows-x64.zip
+a8a42f601ed96a7af37d2077fd001fd53eac5fed397d6b2f80da37bd4bcf3e40  NeoCommander.exe

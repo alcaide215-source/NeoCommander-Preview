@@ -6,13 +6,21 @@ Gestor de archivos portátil de dos paneles para Windows x64. Puedes ver el orig
 
 ![Neo Commander dev164 en vista moderna: dos paneles con carpetas, PDF, imágenes, ZIP, audio y documentos, con Proteger originales activado.](modern164-es.png)
 
-[![Descargar para Windows x64 · Neo Commander 1.2 Beta 11 (ZIP)](download-es.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
+[![Descargar para Windows x64 · Neo Commander 1.2 (ZIP)](download-es.svg)](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/1.2/NeoCommander-1.2-Windows-x64.zip)
 
-[Notas de la beta y archivos](beta-11/README.md) · [Descarga directa del ZIP](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/beta-11/NeoCommander-1.2-dev440-Windows-x64.zip)
+[Notas de la versión estable](1.2/README.md) · [Descarga directa del ZIP](https://raw.githubusercontent.com/alcaide215-source/NeoCommander-Preview/main/1.2/NeoCommander-1.2-Windows-x64.zip)
 
 Extrae el ZIP completo y abre `NeoCommander.exe`. Requiere .NET Framework 4.8. No incluye instalador ni firma digital. SmartScreen puede mostrar un aviso de reputación. Conserva activas las protecciones de Windows, analiza el archivo y verifica su huella. Si Windows bloquea el archivo o la huella no coincide, no lo ejecutes. Prueba con copias prescindibles. El código sigue en privado.
 
-**Beta 11 · dev440.** Abre una foto con **Espacio** y pulsa **Marcar fotos**. Usa las casillas para marcar y las miniaturas para ver otras imágenes. **F5** copia las marcadas. Pulsa **Listo** para terminar.
+**Novedades de Neo Commander 1.2**
+
+- **Ctrl+V** guarda una captura como PNG o texto como TXT en una carpeta NTFS local. Escribe el nombre y confirma. Si has copiado archivos, se mantiene el pegado de archivos.
+- Pulsa una columna y usa **Mayús y clic** en otra. Por ejemplo, ordena por extensión y después por fecha. Repite en la segunda para invertir el orden.
+- **Espacio → Galería** muestra 24 fotos por página sin deformarlas. Pulsa una miniatura para verla en el otro panel.
+- **Más → Herramientas → Uso de espacio** permite explorar el mapa de carpetas. En **Archivos grandes**, selecciona un archivo y pulsa **Localizar en panel**. Cada análisis cubre hasta 10.000 entradas locales en NTFS.
+- **Ctrl+Z** y **Ctrl+Y** permiten deshacer y rehacer la última transferencia de hasta 500 archivos normales en discos NTFS locales durante la sesión. Las carpetas y los lotes mixtos quedan excluidos. Desactiva **Proteger originales** para estas operaciones y comprueba las rutas antes de confirmar. Al deshacer una copia, se conserva en una carpeta «Neo Recuperacion» dentro del destino y sigue ocupando espacio. Puedes recuperarla manualmente al terminar la sesión.
+
+Abre una foto con **Espacio** y pulsa **Marcar fotos**. Usa las casillas para marcar y las miniaturas para ver otras imágenes. **F5** copia las marcadas. Pulsa **Listo** para terminar.
 
 - La barra se adapta a la selección. Al hacer clic derecho sobre un archivo, encontrarás **Abrir con…** debajo de **Abrir**.
 - En **Selección** puedes pegar una lista de nombres, asignar etiquetas de color o explorar juntas varias carpetas marcadas. Las etiquetas funcionan en NTFS local. En modo portátil duran una sesión.
@@ -25,7 +33,7 @@ La integración con Windows es opcional. En **Ctrl+, → General → Integració
 
 Abre un comprimido en el panel y pulsa **F3** para leer un TXT. **F4** permite editar texto y **F5** extrae la selección. Los formatos ZIP, 7z y RAR compatibles piden la contraseña cuando hace falta. El ZIP de descarga contiene un único ejecutable con el motor integrado.
 
-El EXE es el mismo que se probó en privado. Por eso F1 conserva la frase «Distribución privada». Para identificar esta beta pública, comprueba la versión **1.2.0.440** y la huella SHA-256.
+Pulsa **F1** para consultar la guía de la edición estable 1.2 (442).
 
 **F12** abre Herramientas y complementos. También puedes usar el botón junto a F11. Descargas se identifica con una flecha hacia abajo y muestra su nombre al pasar el ratón.
 
@@ -36,13 +44,13 @@ El EXE es el mismo que se probó en privado. Por eso F1 conserva la frase «Dist
 <details>
 <summary>Verificar la descarga con SHA-256</summary>
 
-SHA-256 (NeoCommander.exe) · `5d17534e91693eef3947c002ec9b937c286733b63a23c34e85968fac5834b765`
+SHA-256 (NeoCommander.exe) · `a8a42f601ed96a7af37d2077fd001fd53eac5fed397d6b2f80da37bd4bcf3e40`
 
-SHA-256 (ZIP) · `c62af267a27e690b4ec150ffb03d6003dd4afbbf302898305288a8fc6ade7b84`
+SHA-256 (ZIP) · `8cfe95fb8f1586b5f3e2200cbd659381c7d571c499b1baf9bf2a0b057dd9845a`
 
 </details>
 
-**Descarga actual · 1.2 Beta 11 (dev440).** [Beta anterior](beta-10/README.md).
+**Descarga actual · 1.2.0.442.** [Beta anterior](beta-11/README.md).
 
 **Perfil y selección**
 
@@ -82,12 +90,12 @@ Esta revisión no compara el contenido de los archivos ni recorre las subcarpeta
 
 ## Hoja de ruta
 
-La última prueba local de dev440 superó las 20 fases en Windows x64, con 162 capturas y 17 comprobaciones de cierre. En una beta anterior, dos ensayos de copia agotaron el tiempo, uno durante la retirada simulada de un dispositivo. Las repeticiones pasaron. La causa sigue pendiente de diagnóstico. Prueba con copias prescindibles y conserva tus originales.
+La última prueba local de 1.2 superó las 20 fases en Windows x64, con 162 capturas y 17 comprobaciones de cierre. En una beta anterior, dos ensayos de copia agotaron el tiempo, uno durante la retirada simulada de un dispositivo. Las repeticiones pasaron. La causa sigue pendiente de diagnóstico. Prueba con copias prescindibles y conserva tus originales.
 
 - **Próximo paso** · Probar la navegación externa y el cierre en Windows de escritorio, y mejorar el rendimiento en carpetas grandes.
 - **Recuperación** · Probar unidades extraíbles, caídas de red y cortes de alimentación.
 - **Facilidad de uso** · Revisar el manejo por teclado, la accesibilidad y las traducciones pendientes.
-- **Antes de la versión estable** · Publicar comparativas reproducibles cuando estén disponibles, revisar dependencias y licencias y completar la guía de uso. Verificar la firma del editor, el sello de tiempo y el comportamiento de la descarga con SmartScreen y Defender activos.
+- **Distribución** · La edición portátil sigue sin firma digital. Queda pendiente comprobar la instalación en un equipo limpio.
 
 ## Participa
 
